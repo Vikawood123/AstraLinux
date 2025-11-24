@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Astra Linux — Особый мир защищённых вычислений</title>
+   <link rel="stylesheet" href="styles.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+   <!-- Шапка -->
+   <header class="header">
+       <div class="container">
+           <div class="header-content">
+               <div class="logo">
+                   <i class="fas fa-shield-alt"></i>
+                   <h1>Astra Linux</h1>
+               </div>
+               <nav class="nav">
+                   <ul>
+                       <li><a href="#about">О системе</a></li>
+                       <li><a href="#history">История</a></li>
+                       <li><a href="#distributions">Дистрибутивы</a></li>
+                       <li><a href="#security">Безопасность</a></li>
+                   </ul>
+               </nav>
+               <div class="theme-toggle">
+                   <button id="theme-toggle" class="theme-btn">
+                       <i class="fas fa-moon"></i>
+                   </button>
+               </div>
+           </div>
+       </div>
+   </header>
+  
+   <!-- Героический экран -->
+   <section class="hero-section">
+       <div class="container">
+           <div class="hero-content">
+               <h2>Создание высокозащищённого мира цифровых технологий</h2>
+               <p>Astra Linux обеспечивает защиту ваших данных и уверенность в завтрашнем дне!</p>
+               <a href="#about" class="btn-primary">Узнать больше</a>
+           </div>
+       </div>
+   </section>
+  
+   <!-- Основная секция -->
+   <main class="content">
+       <section id="about" class="section">
+           <div class="container">
+               <h2 class="section-title">Что такое Astra Linux?</h2>
+               <div class="about-content">
+                   <div class="about-text">
+                       <p>Astra Linux — операционная система специального назначения на базе ядра Linux, созданная для нужд органов государственного и военного управления и других учреждений, работающих с конфиденциальной информацией.</p>
+                       <p>Разработчики Astra Linux создали её в сотрудничестве с Министерством обороны РФ, Академией ФСБ России и Институтом системного программирования РАН.</p>
+                       <h3>Astra Linux Special Edition</h3>
+                       <p>Astra Linux Special Edition — это сертифицированная ОС со встроенными средствами защиты информации (СЗИ) для стабильной и безопасной работы ИТ-инфраструктур любого масштаба и обработки информации различной степени конфиденциальности.</p>
+                       <p>Каждый вариант исполнения имеет номер, состоящий из двух или трёх чисел:</p>
+                       <ul>
+                           <li>Код дистрибутива</li>
+                           <li>Номер очередного обновления</li>
+                           <li>Номер оперативного обновления (опционально)</li>
+                       </ul>
+                   </div>
+                   <div class="about-image">
+                       <div class="image-placeholder">
+                           <i class="fas fa-laptop-code"></i>
+                           <img src="images/cod.png" alt="cod.png">
+                           
+                       </div>
+                   </div>
+               </div>
+           </div>
+       </section>
+      
+       <section id="history" class="section section-dark">
+           <div class="container">
+               <h2 class="section-title">История разработки</h2>
+               <div class="timeline">
+                   <div class="timeline-item">
+                       <div class="timeline-year">2008</div>
+                       <div class="timeline-content">
+                           <h3>Начало разработки</h3>
+                           <p>Проект стартовал в АО «НПО РусБИТех» при поддержке Минобороны РФ.</p>
+                       </div>
+                   </div>
+                   <div class="timeline-item">
+                       <div class="timeline-year">2009</div>
+                       <div class="timeline-content">
+                           <h3>Первая версия</h3>
+                           <p>Выпущена общедоступная версия Astra Linux Common Edition («Орёл»).</p>
+                       </div>
+                   </div>
+                   <div class="timeline-item">
+                       <div class="timeline-year">2011</div>
+                       <div class="timeline-content">
+                           <h3>Специальная версия</h3>
+                           <p>Вышел релиз Astra Linux Special Edition («Смоленск»).</p>
+                       </div>
+                   </div>
+                   <div class="timeline-item">
+                       <div class="timeline-year">2013</div>
+                       <div class="timeline-content">
+                           <h3>Официальное принятие</h3>
+                           <p>Astra Linux принят на снабжение Минобороны России.</p>
+                       </div>
+                   </div>
+               </div>
+           </div>
+       </section>
+      
+       <section id="distributions" class="section">
+           <div class="container">
+               <h2 class="section-title">Типы дистрибутивов Astra Linux</h2>
+               <div class="distro-cards">
+                   <div class="card">
+                       <div class="card-icon">
+                           <i class="fas fa-users"></i>
+                       </div>
+                       <h3>Common Edition («Орёл»)</h3>
+                       <p>Широко доступен для всех пользователей и подходит для общих потребностей.</p>
+                       <ul>
+                           <li>Для обычных пользователей</li>
+                           <li>Базовые функции безопасности</li>
+                           <li>Поддержка популярного ПО</li>
+                       </ul>
+                   </div>
+                   <div class="card">
+                       <div class="card-icon">
+                           <i class="fas fa-shield-alt"></i>
+                       </div>
+                       <h3>Special Edition («Смоленск»)</h3>
+                       <p>Специальная версия с усиленными механизмами защиты и строгими стандартами безопасности.</p>
+                       <ul>
+                           <li>Для государственных структур</li>
+                           <li>Усиленная защита информации</li>
+                           <li>Сертификация ФСТЭК</li>
+                       </ul>
+                   </div>
+               </div>
+           </div>
+       </section>
+      
+       <section id="security" class="section section-dark">
+           <div class="container">
+               <h2 class="section-title">Уровни защищённости ОС Astra Linux</h2>
+               <div class="security-content">
+                   <div class="security-text">
+                       <p>Впервые в российской практике в одном релизе Astra Linux Special Edition реализованы несколько уровней защиты, включая безопасную среду виртуализации, на выбор заказчика и с учётом данных о модели нарушителей и актуальных для организации угроз.</p>
+                       
+                       <div class="security-level">
+                           <h3>Усиленный уровень защищённости «Воронеж»</h3>
+                           <p>Рекомендуется для обработки конфиденциальной информации в государственных информационных системах (ГИС), в информационных системах персональных данных, а также в составе значимых объектов критической информационной инфраструктуры (КИИ) любого класса (уровня, категории) защищённости.</p>
+                       </div>
+                       
+                       <div class="security-level">
+                           <h3>Максимальный уровень защищённости «Смоленск»</h3>
+                           <p>Рекомендуется для обработки информации любой категории доступа в ГИС, в информационных системах персональных данных, в составе значимых объектов КИИ, иных информационных (автоматизированных) системах, обрабатывающих информацию ограниченного доступа, в том числе содержащую сведения, составляющие гостайну, до степени особой важности включительно.</p>
+                       </div>
+                       
+                       <h3>Жизненный цикл ОС Astra Linux</h3>
+                       <img src="images/gc.png" alt="gc.png">
+                       <section id="distributions" class="section">
+          
+
+   <div class="container" style="max-width: 800px; margin: 20px auto; padding: 20px; background-color: #fff; box-shadow: 0 0 10px rgba(0,0,0,0.1); border-radius: 8px;">
+    <h2 class="section-title" style="text-align: center; color: #333; margin-bottom: 25px;">Процесс загрузки ОС</h2>
+    <p style="line-height: 1.6; color: #555;">Загрузчик GRUB2:
+        выводит окно загрузчика, позволяет отредактировать меню (разово изменить параметры загрузки), также предоставляет командную строку, схожую с bash;
+        умеет обеспечивать загрузку нескольких ОС;
+        имеет модульную структуру, позволяет загружать драйверы для распознавания файловых систем;
+        загружает ядро Linux, образ initramfs в память, передаёт управление ядру.
+    </p>
+    
+    <div class="photo-wrapper" style="width: 200px; height: 150px; margin: 25px auto; border: 1px solid #ccc; padding: 5px; box-sizing: border-box; display: flex; justify-content: center; align-items: center; overflow: hidden; border-radius: 4px;">
+        <img src="images/photo1.jpg" alt="photo1.jpg" style="max-width: 100%; max-height: 100%; height: auto; display: block; object-fit: contain;">
+    </div>
+
+    <p style="line-height: 1.6; color: #555; margin-top: 25px;">
+        Управление службами осуществляется с помощью программы Инициализация системы, которую можно запустить из меню Пуск — раздел Система группы Параметры.
+    </p>
+
+    <div class="photo-wrapper" style="width: 200px; height: 150px; margin: 25px auto; border: 1px solid #ccc; padding: 5px; box-sizing: border-box; display: flex; justify-content: center; align-items: center; overflow: hidden; border-radius: 4px;">
+        <img src="images/photo2.jpg" alt="photo2.jpg" style="max-width: 100%; max-height: 100%; height: auto; display: block; object-fit: contain;">
+    </div>
+
+    <!-- ДОБАВЛЕННЫЙ НОВЫЙ БЛОК ТЕКСТА И ФОТОГРАФИЙ -->
+    <p style="line-height: 1.6; color: #555; margin-top: 25px;">
+        Инициализация системы позволяет управлять запуском системных и пользовательских юнитов, настраивать сеансы logind, конфигурировать таймеры и периодические работы, просматривать и изменять файлы конфигурации systemd. Основной способ — раздел Загрузчик GRUB2 в параметрах системы. Перейти к нему можно с помощью соответствующего пункта меню Пуск в группе Параметры. Также в меню Пуск можно выбрать пункт Параметры системы, а затем выполнить переход. Для изменения параметров загрузчика потребуется ввести пароль администратора.
+    </p>
+    <div class="photo-wrapper" style="width: 200px; height: 150px; margin: 25px auto; border: 1px solid #ccc; padding: 5px; box-sizing: border-box; display: flex; justify-content: center; align-items: center; overflow: hidden; border-radius: 4px;">
+        <img src="images/photo3.jpg" alt="photo3.jpg" style="max-width: 100%; max-height: 100%; height: auto; display: block; object-fit: contain;">
+    </div>
+
+    <p style="line-height: 1.6; color: #555; margin-top: 25px;">
+        Внешний вид, которая содержит инструменты для настройки внешнего вида меню загрузчика.
+    </p>
+
+    <div class="photo-wrapper" style="width: 200px; height: 150px; margin: 25px auto; border: 1px solid #ccc; padding: 5px; box-sizing: border-box; display: flex; justify-content: center; align-items: center; overflow: hidden; border-radius: 4px;">
+        <img src="images/photo4.jpg" alt="photo4.jpg" style="max-width: 100%; max-height: 100%; height: auto; display: block; object-fit: contain;">
+    </div>
+
+    <p style="line-height: 1.6; color: #555; margin-top: 25px;">
+        Дополнительно, на которой можно настроить следующие параметры:
+        поле Параметры ядра Linux — в строках ввода Обычные записи и Все записи устанавливаются значения параметров, передаваемых ядру Linux соответственно при загрузке обычной записи (пункт меню для загрузки ОС) и любой записи.
+    </p>
+
+    <div class="photo-wrapper" style="width: 200px; height: 150px; margin: 25px auto; border: 1px solid #ccc; padding: 5px; box-sizing: border-box; display: flex; justify-content: center; align-align-items: center; overflow: hidden; border-radius: 4px;">
+        <img src="images/photo5.jpg" alt="photo5.jpg" style="max-width: 100%; max-height: 100%; height: auto; display: block; object-fit: contain;">
+    </div>
+
+    <p style="line-height: 1.6; color: #555; margin-top: 25px;">
+        При включении компьютера отображается меню загрузчика GRUB. Оно формируется исходя из указанных выше параметров.
+        Одним из пунктов меню является режим восстановления. В строке с таким пунктом будет указано (recovery mode).
+    </p>
+
+    <div class="photo-wrapper" style="width: 200px; height: 150px; margin: 25px auto; border: 1px solid #ccc; padding: 5px; box-sizing: border-box; display: flex; justify-content: center; align-items: center; overflow: hidden; border-radius: 4px;">
+        <img src="images/photo6.jpg" alt="photo6.jpg" style="max-width: 100%; max-height: 100%; height: auto; display: block; object-fit: contain;">
+    </div>
+
+    <p style="line-height: 1.6; color: #555; margin-top: 25px;">
+        Он позволяет запустить операционную систему без графического интерфейса в целях её настройки и отладки.
+    </p>
+
+    <div class="photo-wrapper" style="width: 200px; height: 150px; margin: 25px auto; border: 1px solid #ccc; padding: 5px; box-sizing: border-box; display: flex; justify-content: center; align-items: center; overflow: hidden; border-radius: 4px;">
+        <img src="images/photo7.jpg" alt="photo7.jpg" style="max-width: 100%; max-height: 100%; height: auto; display: block; object-fit: contain;">
+    </div>
+    <!-- КОНЕЦ ДОБАВЛЕННОГО НОВОГО БЛОКА -->
+
+</div>
+
+
+
+                   <div class="security-image">
+                       
+                           <p></p>
+                       </div>
+                   </div>
+               </div>
+           </div>
+       </section>
+   </main>
+  
+   <!-- Нижняя часть -->
+   <footer class="footer">
+       <div class="container">
+           <div class="footer-content">
+               <div class="footer-logo">
+                   <i class="fas fa-shield-alt"></i>
+                   <h3>Astra Linux</h3>
+                   <p>Специализированная защита информации для государств и корпораций</p>
+               </div>
+               <div class="footer-links">
+                   <h4>Быстрые ссылки</h4>
+                   <ul>
+                       <li><a href="#about">О системе</a></li>
+                       <li><a href="#history">История</a></li>
+                       <li><a href="#distributions">Дистрибутивы</a></li>
+                       <li><a href="#security">Безопасность</a></li>
+                   </ul>
+               </div>
+           </div>
+           <div class="footer-bottom">
+               <p>© 2025 Astra Linux. Все права защищены.</p>
+           </div>
+       </div>
+   </footer>
+
+   <script src="script.js"></script>
+</body>
+</html>
